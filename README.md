@@ -1,6 +1,6 @@
-Olá, meu nome Jhonny
+Olá, meu nome é Jhonny Bendheim!
 
-Analista de infraestrutura e ServiceDesk | Estudante de programação Front-end | Back-end | SQL | Automação!
+Data Architect | Data Engineer | Every problem is an opportunity to innovate
 
 
 
